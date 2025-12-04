@@ -8,5 +8,7 @@ data class Item(
     @PrimaryKey(autoGenerate = true)
     val id: Long = 0,
     val title: String,
-    val status: String
+    val status: String,
+    val type: String?,
+    val date: String?
 )

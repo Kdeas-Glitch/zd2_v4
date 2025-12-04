@@ -24,15 +24,11 @@ class LoginActivity : AppCompatActivity() {
 
         viewModel = ViewModelProvider(this)[LoginViewModel::class.java]
 
-        initViews()
-        initViewModel()
-        setupClickListeners()
-    }
-
-    private fun initViews() {
         etUsername = findViewById(R.id.etUsername)
         etPassword = findViewById(R.id.etPassword)
         btnLogin = findViewById(R.id.btnLogin)
+        initViewModel()
+        setupClickListeners()
     }
 
     private fun initViewModel() {

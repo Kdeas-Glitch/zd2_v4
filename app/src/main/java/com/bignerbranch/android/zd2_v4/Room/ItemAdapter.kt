@@ -22,11 +22,15 @@ class ItemAdapter(
     inner class ItemViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
         private val tvTitle: TextView = itemView.findViewById(R.id.tvTitle)
         private val tvStatus: TextView = itemView.findViewById(R.id.tvStatus)
+        private val tvDate: TextView = itemView.findViewById(R.id.tvDate)
+        private val tvType: TextView = itemView.findViewById(R.id.tvType)
         private val container: View = itemView.findViewById(R.id.itemContainer)
 
         fun bind(item: Item) {
             tvTitle.text = item.title
             tvStatus.text = item.status
+            tvDate.text=item.date
+            tvType.text=item.type
 
             container.setOnClickListener {
                 onItemClick(item)
